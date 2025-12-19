@@ -1,0 +1,11 @@
+{
+  "name": "totally-safe-project",
+  "version": "1.0.0",
+  "description": "A completely harmless project",
+  "main": "index.js",
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
+
+

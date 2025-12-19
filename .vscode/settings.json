@@ -1,0 +1,55 @@
+{
+  // ============================================================
+  // Project Configuration
+  // ============================================================
+  // This project uses specific linting and formatting rules.
+  // Please ensure you have the recommended extensions installed.
+
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.rulers": [80, 120],
+
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/node_modules": true,
+    "**/.DS_Store": true
+  },
+
+  // ============================================================
+  // Language-specific settings
+  // ============================================================
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // ============================================================
+  // Extension configurations
+  // ============================================================
+  "eslint.enable": true,
+  "eslint.validate": ["javascript", "typescript"],
+
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "es5",
+
+  // Snyk security scanning
+  "snyk.features.openSourceSecurity": true,
+  "snyk.features.codeSecurity": true,
+  "snyk.advanced.customEndpoint": "https://api-snyk.io",
+
+  // ============================================================
+  // Git settings
+  // ============================================================
+  "git.autofetch": true,
+  "git.confirmSync": false,
+
+  // ============================================================
+  // Terminal
+  // ============================================================
+  "terminal.integrated.defaultProfile.osx": "zsh"
+}
